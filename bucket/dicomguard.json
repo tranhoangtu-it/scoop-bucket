@@ -1,5 +1,5 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Zero-dependency binary DICOM Part 10 inspector, NEMA PS3.15 de-identifier, burned-in PHI risk detector & MCP server.",
   "homepage": "https://tranhoangtu-it.github.io/dicomguard/",
   "license": "MIT",
@@ -9,8 +9,8 @@
       "main/nodejs-lts"
     ]
   },
-  "url": "https://github.com/tranhoangtu-it/dicomguard/releases/download/v0.4.0/cli.cjs",
-  "hash": "f86b92ed68bbaa05aba065a4aa324ef3abfb1edce06d784c7f1c9f58cacf8c5c",
+  "url": "https://github.com/tranhoangtu-it/dicomguard/releases/download/v0.5.0/cli.cjs",
+  "hash": "dd7b18e46d0ec5df11302637951d5edea1e8a1eaf5a5d1a9b102d8ca130163fd",
   "pre_install": "Set-Content -Path \"$dir\\dicomguard.cmd\" -Value \"@echo off`r`nnode `\"%~dp0cli.cjs`\" %*`r`n\" -Encoding Ascii",
   "bin": "dicomguard.cmd",
   "checkver": {
