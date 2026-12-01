@@ -1,5 +1,5 @@
 {
-  "version": "1.28.0",
+  "version": "1.28.1",
   "description": "Find, redact, and block plaintext secrets leaked into Claude Code, Cursor, Codex, Gemini CLI, Aider & MCP configs.",
   "homepage": "https://tranhoangtu-it.github.io/clawleak/",
   "license": "MIT",
@@ -9,8 +9,8 @@
       "main/nodejs-lts"
     ]
   },
-  "url": "https://github.com/tranhoangtu-it/clawleak/releases/download/v1.28.0/cli.cjs",
-  "hash": "0577e9e17798ac22a4ed12b63b40ca15490c133f264ea71a78f09ef0736b093d",
+  "url": "https://github.com/tranhoangtu-it/clawleak/releases/download/v1.28.1/cli.cjs",
+  "hash": "f5327ceef7b85a59f149c57430ee177851688b5487434cc0dc457099c556d497",
   "pre_install": "Set-Content -Path \"$dir\\clawleak.cmd\" -Value \"@echo off`r`nnode `\"%~dp0cli.cjs`\" %*`r`n\" -Encoding Ascii",
   "bin": "clawleak.cmd",
   "checkver": {
