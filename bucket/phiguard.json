@@ -1,6 +1,6 @@
 {
-  "version": "0.19.0",
-  "description": "Zero-dependency PHI de-identification, HIPAA / VN QD 4750 / JP APPI guardrails & MCP server for FHIR R4, HL7v2, CDA, REDCap, VCF, PED & CDISC Dataset-JSON.",
+  "version": "0.20.0",
+  "description": "Zero-dependency PHI de-identification, HIPAA / VN QD 4750 / JP APPI guardrails & MCP server for FHIR R4, HL7v2, CDA, REDCap, VCF, PED, SAM & CDISC Dataset-JSON.",
   "homepage": "https://tranhoangtu-it.github.io/phiguard/",
   "license": "MIT",
   "suggest": {
@@ -9,8 +9,8 @@
       "main/nodejs-lts"
     ]
   },
-  "url": "https://github.com/tranhoangtu-it/phiguard/releases/download/v0.19.0/cli.cjs",
-  "hash": "08a6b45592eeff381baa55c7cb990f5d587aa9f95e7b9f2670abcc3cb957c6d1",
+  "url": "https://github.com/tranhoangtu-it/phiguard/releases/download/v0.20.0/cli.cjs",
+  "hash": "5aa478a9369e2b0f514ac982e7aaa1287d8855c786d5056082372c2828d2d004",
   "pre_install": "Set-Content -Path \"$dir\\phiguard.cmd\" -Value \"@echo off`r`nnode `\"%~dp0cli.cjs`\" %*`r`n\" -Encoding Ascii",
   "bin": "phiguard.cmd",
   "checkver": {
