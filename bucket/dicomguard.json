@@ -1,6 +1,6 @@
 {
-  "version": "0.22.0",
-  "description": "Zero-dependency binary DICOM/DICOMDIR/BrainVision/WFDB/OME-XML/Analyze 7.5/AFNI/Interfile/PAR-REC/NIfTI/NRRD/MHA/MGH/GIfTI/EDF/SVS de-identifier & 22-tool MCP server.",
+  "version": "0.23.0",
+  "description": "Zero-dependency binary DICOM/DICOMDIR/BrainVision/WFDB/OME-XML/Analyze 7.5/AFNI/Interfile/PAR-REC/MRtrix3/NIfTI/NRRD/MHA/MGH/GIfTI/EDF/SVS de-identifier & 23-tool MCP server.",
   "homepage": "https://tranhoangtu-it.github.io/dicomguard/",
   "license": "MIT",
   "suggest": {
@@ -9,8 +9,8 @@
       "main/nodejs-lts"
     ]
   },
-  "url": "https://github.com/tranhoangtu-it/dicomguard/releases/download/v0.22.0/cli.cjs",
-  "hash": "f63ee9673224c24c8f2d625087de2c1597589c903bd0a4dfb653a79afc9e2518",
+  "url": "https://github.com/tranhoangtu-it/dicomguard/releases/download/v0.23.0/cli.cjs",
+  "hash": "ce84ea5deae98aac31a76ff6212b8402ef54209e547cde952c6509775853b084",
   "pre_install": "Set-Content -Path \"$dir\\dicomguard.cmd\" -Value \"@echo off`r`nnode `\"%~dp0cli.cjs`\" %*`r`n\" -Encoding Ascii",
   "bin": "dicomguard.cmd",
   "checkver": {
