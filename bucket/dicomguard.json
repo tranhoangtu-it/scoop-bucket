@@ -1,6 +1,6 @@
 {
-  "version": "0.16.0",
-  "description": "Zero-dependency binary DICOM/DICOMDIR/BrainVision/NIfTI/NRRD/MHA/MGH/GIfTI/EDF/Aperio SVS de-identifier & 16-tool MCP server.",
+  "version": "0.17.0",
+  "description": "Zero-dependency binary DICOM/DICOMDIR/BrainVision/WFDB/NIfTI/NRRD/MHA/MGH/GIfTI/EDF/Aperio SVS de-identifier & 17-tool MCP server.",
   "homepage": "https://tranhoangtu-it.github.io/dicomguard/",
   "license": "MIT",
   "suggest": {
@@ -9,8 +9,8 @@
       "main/nodejs-lts"
     ]
   },
-  "url": "https://github.com/tranhoangtu-it/dicomguard/releases/download/v0.16.0/cli.cjs",
-  "hash": "c78fe136a2bf1b5a59069313df4ae42601b0a614ab5b847be430f55a094e24f8",
+  "url": "https://github.com/tranhoangtu-it/dicomguard/releases/download/v0.17.0/cli.cjs",
+  "hash": "bd82f28d89850a1d610ff5ad09276cb9d29da0181b37e95a98d3b7f5aa3fbd0f",
   "pre_install": "Set-Content -Path \"$dir\\dicomguard.cmd\" -Value \"@echo off`r`nnode `\"%~dp0cli.cjs`\" %*`r`n\" -Encoding Ascii",
   "bin": "dicomguard.cmd",
   "checkver": {
