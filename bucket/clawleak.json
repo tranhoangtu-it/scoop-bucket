@@ -1,6 +1,6 @@
 {
-  "version": "1.28.27",
-  "description": "Find, redact, and block plaintext secrets across 212 detectors in Claude Code, Cursor, Codex, Gemini CLI, Aider & MCP configs.",
+  "version": "1.28.28",
+  "description": "Find, redact, and block plaintext secrets across 214 detectors in Claude Code, Cursor, Codex, Gemini CLI, Aider & MCP configs.",
   "homepage": "https://tranhoangtu-it.github.io/clawleak/",
   "license": "MIT",
   "suggest": {
@@ -9,8 +9,8 @@
       "main/nodejs-lts"
     ]
   },
-  "url": "https://github.com/tranhoangtu-it/clawleak/releases/download/v1.28.27/cli.cjs",
-  "hash": "fd2239de35773def89ebb711546d3c1e48060a6ed61b54087ac158efa3741266",
+  "url": "https://github.com/tranhoangtu-it/clawleak/releases/download/v1.28.28/cli.cjs",
+  "hash": "3305a117ff3afacef8f9e5eb71b2c0d7417daab9e8b481e8dc5f3300b3942028",
   "pre_install": "Set-Content -Path \"$dir\\clawleak.cmd\" -Value \"@echo off`r`nnode `\"%~dp0cli.cjs`\" %*`r`n\" -Encoding Ascii",
   "bin": "clawleak.cmd",
   "checkver": {
